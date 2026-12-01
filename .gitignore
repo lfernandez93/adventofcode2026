@@ -33,3 +33,6 @@ bin/
 
 ### IntelliJ project files ###
 .idea/
+
+### Advent of Code puzzle inputs (do not share) ###
+**/input.txt
